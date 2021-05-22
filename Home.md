@@ -55,12 +55,15 @@ Batch script: - CSH, Java (except commonly distributed Java packages also: simpl
 Web carousel: HTML, CSS3 (used for animation of carousel), JavaScript (for loading xml datafile and navigation buttons)
 
 # Live demo
-[https://katalog.svkos.cz/carousel/](http://katalog.svkos.cz/carousel/)
+[https://katalog.svkos.cz/carousel/](https://katalog.svkos.cz/carousel/)
+# Live at library
+[https://katalog.osu.cz/](https://katalog.osu.cz/)
+[https://katalog.svkos.cz/](https://katalog.svkos.cz/)
 
 # Schema
-![](https://katalog.svkos.cz/carousel-pack/popis/backend_diagram_eng.png)
+![](https://github.com/osulib/carousel-for-news-in-collection-ALEPH-/blob/master/backend_diagram_eng.png)
 
 # License, author
-Matyas F. Bajger, Moravian-Silesian Research Library in Ostrava, https://www.svkos.cz
+Matyas F. Bajger, 2019 @ Moravian-Silesian Research Library in Ostrava, https://www.svkos.cz
 
 GNU Public Licence 3.0, CC BY-SA 
